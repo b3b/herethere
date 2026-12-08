@@ -1,6 +1,6 @@
 ---
 name: there-cli
-description: "Operate a running herethere target with the installed `there` terminal CLI: check connectivity, inspect live Python state and logs, execute Python or remote shell commands, and transfer files. Use when a task mentions herethere, a `there.env` connection, the `there` command, remote live-process debugging, remote code execution, or moving files to or from a herethere server."
+description: "Operate a running herethere target with the installed `there` terminal CLI: check connectivity, inspect live Python state and logs, execute Python or remote shell commands, and transfer files. Use when a task mentions herethere, a `there.env` connection, the `there` command, operating a live Blender scene, remote live-process debugging, remote code execution, or moving files to or from a herethere server."
 ---
 
 # Use the `there` CLI
@@ -10,6 +10,9 @@ and shell execution as actions in the live remote process or host, not as a
 local sandbox.
 
 ## Workflow
+
+If your target has a [dedicated workflow](#target-specific-workflows), follow it
+for setup and commands. Otherwise, use the steps below.
 
 1. Resolve the command used to invoke `there`, then use it consistently:
    - Use an explicit command or runner supplied by the user first.
@@ -130,3 +133,8 @@ Consult the applicable section of
 failure or JSON-envelope semantics, or an unfamiliar command requires more
 detail than this file provides. Routine commands with established syntax do
 not require reopening the reference.
+
+## Target-specific workflows
+
+- For a live Blender scene, use the [Blender launcher](references/blender.md)
+  for connection setup and scene commands. It selects the profile and handles discovery.

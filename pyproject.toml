@@ -80,6 +80,7 @@ include = ["herethere*"]
 [tool.setuptools.package-data]
 "herethere" = [
     ".agents/skills/there-cli/SKILL.md",
+    ".agents/skills/there-cli/scripts/blender/*.py",
     ".agents/skills/there-cli/agents/openai.yaml",
     ".agents/skills/there-cli/references/*.md",
 ]

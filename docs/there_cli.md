@@ -243,6 +243,11 @@ code `5`. SFTP operation failures, including missing remote paths, use exit
 code `4`. A connection lost during transfer uses exit code `3`, and a transfer
 timeout uses exit code `124`. JSON mode reports these as structured errors.
 
+## Coding agent skills
+
+For agent-driven CLI usage, see [Coding agent skills](coding_agents.md) to
+install the bundled `there-cli` skill and check the connection to your target.
+
 ## Extending the CLI
 
 Commands registered in the `herethere.cli` entry-point group may be ordinary
