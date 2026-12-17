@@ -1,6 +1,11 @@
 Changelog
 =========
 
+0.3.4
+-----
+
+* Added Blender support on Linux to the bundled ``there-cli`` agent skill
+
 0.3.3
 -----
 
